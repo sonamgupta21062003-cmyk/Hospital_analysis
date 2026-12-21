@@ -50,6 +50,27 @@ A hospital runs **15 departments** with 15 doctors and 20 support staff. Its pat
 
 ## 2. Project structure
 
+```mermaid
+flowchart LR
+    R[Hospital-Analytics] --> S[sql/]
+    R --> N[notebooks/]
+    R --> P[scripts/]
+    R --> I[images/]
+    R --> A[assets/]
+    R --> M[README.md and requirements.txt]
+    S --> S0[00 schema and samples]
+    S --> S1[01 auditing]
+    S --> S2[02 cleaning]
+    S --> S3[03 joins and view]
+    S --> S4[04 business insights]
+    N --> N1[hospital_management_analysis.ipynb]
+    P --> P1[generate_charts.py]
+    I --> I1[README charts]
+    A --> A1[Dashboard screenshots]
+```
+
+**Folder tree**
+
 ```
 Hospital-Analytics/
 ├── README.md
@@ -123,6 +144,24 @@ erDiagram
 ---
 
 ## 5. SQL workflow
+
+```mermaid
+flowchart TD
+    A[(Raw tables<br/>Hospital_analysis)] --> B
+    subgraph B[Step 1 · 01_auditing.sql]
+        B1[Null checks] --> B2[Duplicate checks] --> B3[Invalid value checks]
+    end
+    B --> C
+    subgraph C[Step 2 · 02_cleaning.sql]
+        C1[Rename tables and columns] --> C2[Realign shifted and split fields] --> C3[Convert text to DATE and INT]
+    end
+    C --> D
+    subgraph D[Step 3 · 03_joins.sql]
+        D1[Aggregate each child table in a CTE] --> D2[LEFT JOIN to patient] --> D3[[vw_patient_360_master]]
+    end
+    D --> E[Step 4 · 04_insights.sql<br/>8 business questions]
+    D --> F[Python notebook<br/>EDA and statistics]
+```
 
 ### Step 1: Audit (`01_auditing.sql`)
 
