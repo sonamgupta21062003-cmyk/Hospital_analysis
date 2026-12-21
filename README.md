@@ -1,4 +1,5 @@
-![Uploading image.png…]()
+<img width="2048" height="512" alt="image" src="https://github.com/user-attachments/assets/4cd8ed0f-0503-4de1-a619-23052beaffb0" />
+
 
 
 # 🏥 Hospital Operations & Revenue Analytics
