@@ -1,4 +1,5 @@
-<img src="assets/finance_dashboard.png" alt="Hospital finance dashboard" width="100%">
+![Uploading image.png…]()
+
 
 # 🏥 Hospital Operations & Revenue Analytics
 
@@ -251,7 +252,8 @@ FROM patient p LEFT JOIN lab ON lab.patient_id = p.patient_id;
 
 ### 8.1 Six departments earn most of the money
 
-<img src="images/department_revenue.png" width="750" alt="Gross billed by department">
+<img width="772" height="533" alt="image" src="https://github.com/user-attachments/assets/294da63e-b707-4a92-865d-fa2f71395844" />
+
 
 Urology, Oncology, Orthopedics, Cardiology, Neurology and Gastroenterology generate **77%** of billing.
 
@@ -259,7 +261,8 @@ Urology, Oncology, Orthopedics, Cardiology, Neurology and Gastroenterology gener
 
 ### 8.2 Insurance is the main source of cash
 
-<img src="images/payer_mix.png" width="700" alt="Gross billed by payment method">
+<img width="768" height="548" alt="image" src="https://github.com/user-attachments/assets/20a1af4b-858c-4768-b4d5-426d7655ebde" />
+
 
 Insurance accounts for **58%** of billed value. Discounts total only 1.9%.
 
@@ -267,7 +270,8 @@ Insurance accounts for **58%** of billed value. Discounts total only 1.9%.
 
 ### 8.3 A minority of patients drives billing
 
-<img src="images/acuity_tiers.png" width="750" alt="Share of billing by patient tier">
+<img width="1237" height="736" alt="image" src="https://github.com/user-attachments/assets/973f4e00-c532-4755-84e2-43b38bf6809f" />
+
 
 Tiers 1 and 2 hold **13 of 30 patients** and about **83%** of billing. The average Tier 1 bill is 56.6K, against 7.9K for routine outpatients.
 
@@ -275,7 +279,8 @@ Tiers 1 and 2 hold **13 of 30 patients** and about **83%** of billing. The avera
 
 ### 8.4 Working-age adults are the core group
 
-<img src="images/age_groups.png" width="700" alt="Patients by age group">
+<img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/86c75c8d-468b-4c6c-b92a-2293c9f9c714" />
+
 
 **23 of 30** patients are aged 31 to 60.
 
@@ -283,7 +288,8 @@ Tiers 1 and 2 hold **13 of 30 patients** and about **83%** of billing. The avera
 
 ### 8.5 Radiology leads laboratory revenue
 
-<img src="images/lab_revenue.png" width="700" alt="Net lab revenue by category">
+<img width="1355" height="737" alt="image" src="https://github.com/user-attachments/assets/55dbd9c6-671c-4b6a-8bf2-61f90008397c" />
+
 
 Radiology contributes about **68%** of the 39.4K net lab revenue in the test-level analysis.
 
@@ -401,6 +407,6 @@ python scripts/generate_charts.py
 
 ## Author
 
-**[Your Name]** · Aspiring Data Analyst (SQL, Python, Power BI)
+**[S.G.]** · Aspiring Data Analyst (SQL, Python, Power BI)
 
 *If this project helped you, a ⭐ on the repo is appreciated.*
